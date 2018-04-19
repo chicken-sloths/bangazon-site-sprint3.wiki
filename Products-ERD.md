@@ -1,1 +1,1 @@
-![Products ERD](https://i.imgur.com/ngypG0v.png)
+![Products ERD](https://i.imgur.com/ViUWI4k.png)
